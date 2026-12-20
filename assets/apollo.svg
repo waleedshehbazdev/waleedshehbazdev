@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="116" viewBox="0 0 960 116">
+<title>ApolloMed patient workflow</title>
+<rect width="960" height="116" rx="16" fill="#101c32"/>
+<g stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path stroke="#65efd0" d="M42 41h40v38H42zM42 52h40M52 36v10M72 36v10M54 65l6 6 11-12"/>
+<path stroke="#85bbff" d="M338 58h15l7-20 11 40 8-20h16"/>
+<path stroke="#c6a6ff" d="M690 35h34v46l-9-5-8 5-8-5-9 5zM699 46h16M699 56h16M699 66h8"/>
+<path stroke="#637894" d="M261 58h34m-9-9 9 9-9 9M606 58h34m-9-9 9 9-9 9"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#f1f6ff">
+<text x="103" y="67">Scheduling</text><text x="411" y="67">Clinical care</text><text x="746" y="67">Billing</text>
+</g><style>
+@media (prefers-reduced-motion:no-preference){
+.step{animation:visit 6s ease-in-out infinite}
+.second{animation-delay:2s}.third{animation-delay:4s}
+@keyframes visit{0%,35%,100%{opacity:.28}12%,22%{opacity:1}}
+}
+</style>
+<g stroke-width="4" stroke-linecap="round">
+<path class="step" d="M42 97H233" stroke="#65efd0"/>
+<path class="step second" d="M338 97H555" stroke="#85bbff"/>
+<path class="step third" d="M690 97H840" stroke="#c6a6ff"/>
+</g></svg>
+
