@@ -1,40 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" font-family="Arial,sans-serif" fill="#f6faff">
-<title>Muhammad Waleed Shehbaz · Full-stack Software Engineer · 6+ years</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="242" viewBox="0 0 960 242" font-family="Arial, sans-serif" fill="#FAFAFA">
+<title>Muhammad Waleed Shehbaz | Senior Full Stack &amp; Cloud Engineer</title>
 <defs>
-<linearGradient id="sky" x2="1" y2=".5"><stop stop-color="#08172a"/><stop offset="1" stop-color="#292052"/></linearGradient>
-<linearGradient id="wave"><stop stop-color="#54f1d2"/><stop offset="1" stop-color="#b99aff"/></linearGradient>
-<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#988bea" opacity=".45"/></pattern>
+  <linearGradient id="bg"><stop offset=".30" stop-color="#181717"/><stop offset=".75" stop-color="#005B60"/><stop offset="1" stop-color="#00ADAD"/></linearGradient>
+  <linearGradient id="ink"><stop stop-color="#FAFAFA"/><stop offset="1" stop-color="#00E6E4"/></linearGradient>
 </defs>
-<style>
-@media (prefers-reduced-motion:no-preference){
-.float{animation:lift 6s ease-in-out infinite}
-.trace{animation:flow 7s linear infinite}
-.bars{animation:pulse 4s ease-in-out infinite;transform-origin:0 220px}
-@keyframes lift{50%{transform:translateY(-8px)}}
-@keyframes flow{to{stroke-dashoffset:-240}}
-@keyframes pulse{50%{transform:scaleY(.78)}}
-}
-</style>
-<rect width="960" height="400" rx="24" fill="url(#sky)"/>
-<rect x="566" y="12" width="375" height="281" fill="url(#grid)"/>
-<text x="40" y="54" font-size="17" font-weight="bold" letter-spacing="3" fill="#70efcf">6+ YEARS  /  SOFTWARE ENGINEERING</text>
-<text x="37" y="123" font-size="52" font-weight="bold" letter-spacing="-2">Muhammad Waleed<tspan x="37" dy="55">Shehbaz</tspan></text>
-<text x="40" y="228" font-size="28" fill="#d4ccff">Full-stack Software Engineer</text>
-<text x="40" y="267" font-size="21" fill="#bed0ea">SaaS platforms · Web apps · Automation</text>
-<g class="float">
-<rect x="574" y="49" width="318" height="205" rx="15" fill="#101f39" stroke="#696798"/>
-<circle cx="594" cy="67" r="4" fill="#70efcf"/><circle cx="608" cy="67" r="4" fill="#8abfff"/><circle cx="622" cy="67" r="4" fill="#bc9cff"/>
-<path d="M574 83H892M632 83V254" stroke="#39466b"/>
-<path d="M592 108h22m-22 22h17m-17 22h22m-22 22h13" stroke="#8194bf" stroke-width="5" stroke-linecap="round"/>
-<text x="652" y="115" font-size="15" fill="#baccea" letter-spacing="2">ACTIVITY</text>
-<g class="bars" fill="#354674"><rect x="653" y="188" width="15" height="32" rx="4"/><rect x="680" y="171" width="15" height="49" rx="4"/><rect x="707" y="180" width="15" height="40" rx="4"/><rect x="734" y="151" width="15" height="69" rx="4"/><rect x="761" y="165" width="15" height="55" rx="4"/><rect x="788" y="140" width="15" height="80" rx="4"/><rect x="815" y="156" width="15" height="64" rx="4"/><rect x="842" y="131" width="15" height="89" rx="4"/></g>
-<path d="M650 196l41-27 27 9 42-30 29 10 65-39" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="854" cy="119" r="6" fill="#bd9eff"/>
-<rect x="746" y="207" width="179" height="62" rx="15" fill="#202e50" stroke="#827bbc"/>
-<path d="M777 238H892" stroke="#657898" stroke-width="2"/>
-<path class="trace" d="M777 238H892" stroke="#74ffdf" stroke-width="3" stroke-dasharray="12 48"/>
-<circle cx="777" cy="238" r="11" fill="#13233d" stroke="#6debd3" stroke-width="4"/><circle cx="835" cy="238" r="11" fill="#13233d" stroke="#91baff" stroke-width="4"/><circle cx="892" cy="238" r="11" fill="#13233d" stroke="#ccaaff" stroke-width="4"/>
+<rect width="960" height="242" rx="20" fill="url(#bg)"/><rect width="960" height="242" rx="20" fill="#181717" opacity=".32"/>
+<text x="40" y="52" font-size="16" letter-spacing="3" fill="#00E6E4" font-weight="bold">WALEED SHEHBAZ  /  PAKISTAN</text>
+<text x="38" y="117" font-size="46" font-weight="bold">Senior Full Stack</text>
+<text x="38" y="165" font-size="46" font-weight="bold">&amp; Cloud Engineer</text>
+<text x="40" y="212" font-size="21" fill="#ACABAB">.NET   ·   Angular   ·   Azure   ·   Python   ·   Django</text>
+<g transform="translate(776 117)" stroke="url(#ink)" stroke-width="2">
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(0)" opacity="0.28"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(6)" opacity="0.33"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(12)" opacity="0.39"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(18)" opacity="0.44"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(24)" opacity="0.50"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(30)" opacity="0.55"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(36)" opacity="0.60"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(42)" opacity="0.66"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(48)" opacity="0.71"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(54)" opacity="0.77"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(60)" opacity="0.82"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(66)" opacity="0.87"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(72)" opacity="0.93"/>
+  <rect x="-94" y="-66" width="188" height="132" rx="28" fill="none" transform="rotate(78)" opacity="0.98"/>
+<path d="M-24 -15l-18 15 18 15M24 -15l18 15-18 15M7 -23L-7 23" fill="none" stroke-width="5" stroke-linecap="round"/>
 </g>
-<path d="M40 300H920" stroke="#475275"/>
-<text x="40" y="360" font-weight="bold" font-size="21" fill="#70efcf">Python</text><text x="200" y="360" font-weight="bold" font-size="21" fill="#ffacc2">Angular</text><text x="368" y="360" font-weight="bold" font-size="21" fill="#cfb6ff">.NET Core</text><text x="554" y="360" font-weight="bold" font-size="21" fill="#91ceff">Azure Services</text><text x="790" y="360" font-weight="bold" font-size="21" fill="#70efcf">AI Agents</text>
 </svg>

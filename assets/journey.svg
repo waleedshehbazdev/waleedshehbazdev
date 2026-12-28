@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" font-family="Arial, sans-serif" fill="#FAFAFA">
+<title>Engineering journey from computer science to healthcare SaaS</title>
+<defs>
+  <linearGradient id="bg"><stop stop-color="#181717"/><stop offset=".75" stop-color="#005B60"/><stop offset="1" stop-color="#00ADAD"/></linearGradient>
+  <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="105" x2="855"><stop stop-color="#005B60"/><stop offset="1" stop-color="#00ADAD"/></linearGradient>
+</defs>
+<rect width="960" height="150" rx="20" fill="url(#bg)"/><rect width="960" height="150" rx="20" fill="#181717" opacity=".79"/>
+<path d="M105 72H855" stroke="url(#ink)" stroke-width="3"/>
+<g transform="translate(105 0)" text-anchor="middle">
+  <text y="44" fill="#00E6E4" font-size="21" font-weight="bold">2018</text>
+  <circle cy="72" r="9" stroke="#181717" stroke-width="4" fill="#00ADAD"/>
+  <text y="115" font-size="20">CS degree started</text>
+</g>
+<g transform="translate(292.5 0)" text-anchor="middle">
+  <text y="44" fill="#00E6E4" font-size="21" font-weight="bold">2020</text>
+  <circle cy="72" r="9" stroke="#181717" stroke-width="4" fill="#00ADAD"/>
+  <text y="115" font-size="20">Web apps</text>
+</g>
+<g transform="translate(480 0)" text-anchor="middle">
+  <text y="44" fill="#00E6E4" font-size="21" font-weight="bold">2022</text>
+  <circle cy="72" r="9" stroke="#181717" stroke-width="4" fill="#FD526C"/>
+  <text y="115" font-size="20">ERP delivery</text>
+</g>
+<g transform="translate(667.5 0)" text-anchor="middle">
+  <text y="44" fill="#00E6E4" font-size="21" font-weight="bold">2024</text>
+  <circle cy="72" r="9" stroke="#181717" stroke-width="4" fill="#00ADAD"/>
+  <text y="115" font-size="20">Azure services</text>
+</g>
+<g transform="translate(855 0)" text-anchor="middle">
+  <text y="44" fill="#00E6E4" font-size="21" font-weight="bold">2025</text>
+  <circle cy="72" r="9" stroke="#181717" stroke-width="4" fill="#00ADAD"/>
+  <text y="115" font-size="20">Healthcare SaaS</text>
+</g>
+</svg>

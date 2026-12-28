@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="116" viewBox="0 0 960 116">
-<title>ApolloMed patient workflow</title>
-<rect width="960" height="116" rx="16" fill="#101c32"/>
+<title>ApolloMed patient workflow</title><defs><linearGradient id="bg"><stop stop-color="#181717"/><stop offset=".75" stop-color="#005B60"/><stop offset="1" stop-color="#00ADAD"/></linearGradient></defs>
+<rect width="960" height="116" rx="16" fill="url(#bg)"/><rect width="960" height="116" rx="16" fill="#181717" opacity=".79"/>
 <g stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
-<path stroke="#65efd0" d="M42 41h40v38H42zM42 52h40M52 36v10M72 36v10M54 65l6 6 11-12"/>
-<path stroke="#85bbff" d="M338 58h15l7-20 11 40 8-20h16"/>
-<path stroke="#c6a6ff" d="M690 35h34v46l-9-5-8 5-8-5-9 5zM699 46h16M699 56h16M699 66h8"/>
-<path stroke="#637894" d="M261 58h34m-9-9 9 9-9 9M606 58h34m-9-9 9 9-9 9"/>
+<path stroke="#00ADAD" d="M42 41h40v38H42zM42 52h40M52 36v10M72 36v10M54 65l6 6 11-12"/>
+<path stroke="#00E6E4" d="M338 58h15l7-20 11 40 8-20h16"/>
+<path stroke="#FD526C" d="M690 35h34v46l-9-5-8 5-8-5-9 5zM699 46h16M699 56h16M699 66h8"/>
+<path stroke="#ACABAB" d="M261 58h34m-9-9 9 9-9 9M606 58h34m-9-9 9 9-9 9"/>
 </g>
-<g font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#f1f6ff">
+<g font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#FAFAFA">
 <text x="103" y="67">Scheduling</text><text x="411" y="67">Clinical care</text><text x="746" y="67">Billing</text>
 </g><style>
 @media (prefers-reduced-motion:no-preference){
@@ -17,8 +17,7 @@
 }
 </style>
 <g stroke-width="4" stroke-linecap="round">
-<path class="step" d="M42 97H233" stroke="#65efd0"/>
-<path class="step second" d="M338 97H555" stroke="#85bbff"/>
-<path class="step third" d="M690 97H840" stroke="#c6a6ff"/>
+<path class="step" d="M42 97H233" stroke="#00ADAD"/>
+<path class="step second" d="M338 97H555" stroke="#00E6E4"/>
+<path class="step third" d="M690 97H840" stroke="#FD526C"/>
 </g></svg>
-
