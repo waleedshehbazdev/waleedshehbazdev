@@ -45,6 +45,8 @@ Host administrators set up organizations. Each organization’s administrators m
 
 I joined as a junior Angular and .NET developer, progressed to mid-level engineer, and became **team lead**. I worked across sales, purchasing, inventory, manufacturing, finance, HR, and asset management.
 
+**Stack** · Angular, C#, .NET, ASP.NET Core, Entity Framework Core, SQL Server
+
 - **EATO Rice, Haroonabad** — I met with the client to understand how the mill operated, redesigned workflows in the existing ERP, implemented the changes, and deployed the system on site.
 - **Pakistan Pencils (Pvt.) Ltd, Lahore** — I worked directly with the client to map how purchases, stock movements, production, and sales affected one another, then implemented the changes across all four modules.
 
@@ -63,11 +65,11 @@ I built React and Angular interfaces for an online learning platform and integra
 
 | Period | Organization | Role |
 | --- | --- | --- |
-| Oct 2026 – Present | PSEB · Sahiwal | Web Engineering Instructor |
 | Apr 2025 – Present | Infinity8 Solutions | Software Engineer |
-| Aug 2024 – Mar 2025 | Merik Solutions | Software Developer |
+| Oct 2026 – Present | PSEB · Sahiwal | Web Engineering Instructor |
+| Aug 2024 – Mar 2025 | Merik Solutions | Full Stack Developer |
 | Aug 2022 – Aug 2024 | Gluon ERP · Lahore | Junior Developer → Mid-level Engineer → Team Lead |
-| Jun 2020 – Apr 2022 | Metalogix Software House | Web Application Developer |
+| Jun 2020 – Apr 2022 | Metalogix Software House | Full Stack Developer |
 
 ## Teaching and mentorship
 
@@ -79,10 +81,12 @@ I teach two cohorts in the **PSEB Python and Django bootcamp**, a roughly six-mo
 
 | Area | Technologies |
 | --- | --- |
-| Backend | C#, ASP.NET Core, EF Core, Python, Django, Node.js, REST, GraphQL |
+| Backend | C#, .NET, ASP.NET Core, Entity Framework Core, Python, Django, Node.js, REST APIs, GraphQL |
+| SaaS architecture | Multi-tenancy, role-based access control, tenant configuration, API development |
+| ERP delivery | Requirements gathering, manufacturing workflows, inventory management, on-site implementation |
 | Frontend | Angular, React, TypeScript, JavaScript, RxJS, Tailwind CSS |
 | Data and messaging | SQL Server, PostgreSQL, Cosmos DB, Redis, Elasticsearch, Azure Service Bus |
-| Cloud and delivery | Azure App Service, Functions, Blob Storage, Key Vault, Docker, Azure DevOps, GitHub Actions |
+| Cloud and delivery | Azure App Service, Azure Functions, Azure Blob Storage, Azure Key Vault, Docker, Azure DevOps, GitHub Actions |
 | Monitoring | Application Insights, Azure Monitor |
 
 At **Infinity8 Solutions**, I use **n8n** to automate workflows and build AI agents that help summarize requests and suggest next steps for human review.
