@@ -19,8 +19,8 @@
 <g transform="translate(0 139)">
   <text x="24" y="-2" font-size="19" font-weight="bold">Gluon ERP · Lahore</text>
   <text x="24" y="19" font-size="16" fill="#C8C7C7">Developer to team lead</text>
-  <rect x="480" y="-7" width="125" height="14" rx="7" fill="#FD526C"/>
-  <text x="938" y="6" text-anchor="end" font-size="16" fill="#E2E2E2">Aug 2022 – Aug 2024</text>
+  <rect x="465" y="-7" width="140" height="14" rx="7" fill="#FD526C"/>
+  <text x="938" y="6" text-anchor="end" font-size="16" fill="#E2E2E2">May 2022 – Aug 2024</text>
 </g>
 <g transform="translate(0 196)">
   <text x="24" y="-2" font-size="19" font-weight="bold">Merik Solutions</text>
@@ -31,9 +31,9 @@
 <g transform="translate(0 253)">
   <text x="24" y="-2" font-size="19" font-weight="bold">Infinity8 Solutions</text>
   <text x="24" y="19" font-size="16" fill="#C8C7C7">Software Engineer</text>
-  <rect x="640" y="-7" width="105" height="14" rx="7" fill="#00ADAD"/>
+  <rect x="665" y="-7" width="80" height="14" rx="7" fill="#00ADAD"/>
   <circle cx="745" r="6" fill="#00E6E4" stroke="#181717" stroke-width="2"/>
-  <text x="938" y="6" text-anchor="end" font-size="16" fill="#E2E2E2">Apr 2025 – Present</text>
+  <text x="938" y="6" text-anchor="end" font-size="16" fill="#E2E2E2">Sep 2025 – Present</text>
 </g>
 <g transform="translate(0 310)">
   <text x="24" y="-2" font-size="19" font-weight="bold">Microsoft Certified</text>

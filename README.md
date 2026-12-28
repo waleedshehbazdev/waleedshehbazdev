@@ -65,10 +65,10 @@ I built React and Angular interfaces for an online learning platform and integra
 
 | Period | Organization | Role |
 | --- | --- | --- |
-| Apr 2025 – Present | Infinity8 Solutions | Software Engineer |
+| Sep 2025 – Present | Infinity8 Solutions | Software Engineer |
 | Oct 2026 – Present | PSEB · Sahiwal | Web Engineering Instructor |
 | Aug 2024 – Mar 2025 | Merik Solutions | Full Stack Developer |
-| Aug 2022 – Aug 2024 | Gluon ERP · Lahore | Junior Developer → Mid-level Engineer → Team Lead |
+| May 2022 – Aug 2024 | Gluon ERP · Lahore | Junior Developer → Mid-level Engineer → Team Lead |
 | Jun 2020 – Apr 2022 | Metalogix Software House | Full Stack Developer |
 
 ## Teaching and mentorship
